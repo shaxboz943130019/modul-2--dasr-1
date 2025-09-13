@@ -1,0 +1,24 @@
+.boshlanish{
+    background-color: aqua;
+    color: aliceblue;
+    text-align: center;
+}
+body{
+    background-color: red;
+
+}
+.box{
+    background-color: aliceblue;
+    width: 30%;
+    text-align: center;
+    border-radius: 10px;
+}
+.box img{
+    width: 50%;
+}
+.box button{
+    width: 100px;
+    height: 30px;
+    border-radius: 20px;
+
+}
